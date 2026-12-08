@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sobarkemat.github.io/agentquest/sitemap.xml
